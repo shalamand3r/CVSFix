@@ -3,6 +3,15 @@
 
 ---
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="CVSFixIconDark.png">
+    <img src="CVSFixIconLight.png" width="280" alt="CVSFix icon" style="border-radius: 18px;">
+  </picture>
+</p>
+
+---
+
 ## Compatibility
 
 Supports **rootless jailbreaks** on iOS 16.0 and later (CVS requires iOS 16.0+). Tested on **iOS 17.0 with Dopamine**.
